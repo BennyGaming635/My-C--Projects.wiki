@@ -10,3 +10,8 @@ To prepare CutePet for an update click `Windows + X`and click **Run**. Type in `
 Move the file `petData.json`to somewhere safe like your Desktop, Documents etc.
 
 Once you've moved your file please uninstall the app and install the newest version avaliable to you on GitHub.
+
+***
+
+# Bring back your save data
+Now simply bring back your save data by moving the `PetData.json` file to where the new version is installed.
